@@ -94,10 +94,11 @@ Ciclos Norte y todos sus datos son inventados.
 <!-- serie:inicio -->
 ## La serie
 
-Este libro forma parte del itinerario **Aplicaciones con LLM** de la colección **IA en práctica**. Cada libro se puede leer por separado, pero este es el orden recomendado, del primer programa con un modelo de lenguaje a los equipos de agentes. Después, **IA en producción** enseña a servir, medir y vigilar una aplicación así cuando llegan los clientes.
+Este libro forma parte del itinerario **Aplicaciones con LLM** de la colección **IA en práctica**. Cada libro se puede leer por separado, pero este es el orden recomendado, del primer programa con un modelo de lenguaje a los equipos de agentes. Después, **IA en producción** enseña a servir, medir y vigilar una aplicación así cuando llegan los clientes. Y si prefieres empezar por la base, **Aprendizaje automático clásico** enseña a aprender de los datos.
 
 | N.º | Libro | Código | Amazon |
 |---|---|---|---|
+| 2 | Aprendizaje automático clásico | [classical-machine-learning](https://github.com/HernanDiaz/classical-machine-learning) | [Tapa blanda](https://www.amazon.es/dp/B0HYDN88BV) · [Kindle](https://www.amazon.es/dp/B0HYDHFQD1) |
 | 5 | **Ingeniería de aplicaciones con modelos de lenguaje** (este libro) | [llm-engineering](https://github.com/HernanDiaz/llm-engineering) | [Tapa blanda](https://www.amazon.es/dp/B0HMXCBCTN) · [Kindle](https://www.amazon.es/dp/B0HMXG3NXM) |
 | 6 | Herramientas, MCP y skills | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills) | [Tapa blanda](https://www.amazon.es/dp/B0HPDMVMHN) · [Kindle](https://www.amazon.es/dp/B0HPB8LGLC) |
 | 7 | Agentes I: fundamentos | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations) | [Tapa blanda](https://www.amazon.es/dp/B0HNJPT51T) · [Kindle](https://www.amazon.es/dp/B0HNHBBPXW) |

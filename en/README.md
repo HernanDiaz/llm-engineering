@@ -64,10 +64,11 @@ North Cycles and all its data are fictional: e-mails, FAQ, terms and conditions,
 <!-- serie:inicio -->
 ## The series
 
-This book belongs to the **LLM Applications** track of the **AI in Practice** series. Each book can be read on its own, but this is the recommended order, from the first program with a language model to teams of agents. After that, **AI in Production** shows how to serve, measure and monitor an application like these once the customers arrive.
+This book belongs to the **LLM Applications** track of the **AI in Practice** series. Each book can be read on its own, but this is the recommended order, from the first program with a language model to teams of agents. After that, **AI in Production** shows how to serve, measure and monitor an application like these once the customers arrive. And if you would rather start with the basics, **Classical Machine Learning** teaches how to learn from data.
 
 | No. | Book | Code | Amazon |
 |---|---|---|---|
+| 2 | Classical Machine Learning | [classical-machine-learning](https://github.com/HernanDiaz/classical-machine-learning/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HYDDZVX3) · [Kindle](https://www.amazon.com/dp/B0HYDM7N5L) |
 | 5 | **Building Applications with Language Models** (this book) | [llm-engineering](https://github.com/HernanDiaz/llm-engineering/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HMX9N1KQ) · [Kindle](https://www.amazon.com/dp/B0HMX44VJ4) |
 | 6 | Tools, MCP and Skills | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HPDSVBL3) · [Kindle](https://www.amazon.com/dp/B0GX32NW6F) |
 | 7 | Agents I: Foundations | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HNHQY37X) · [Kindle](https://www.amazon.com/dp/B0HNHGF8PV) |
